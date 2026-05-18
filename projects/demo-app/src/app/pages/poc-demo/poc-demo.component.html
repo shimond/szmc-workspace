@@ -1,0 +1,30 @@
+<div class="poc-demo-container">
+  <h1>POC Component Demo</h1>
+  <p class="intro-text">
+    This page demonstrates the POC component from the szmc-shared-ui library.
+    Click on any item to select it.
+  </p>
+
+  <lib-poc
+    [items]="demoItems"
+    (itemSelected)="onItemSelected($event)"
+  ></lib-poc>
+
+  @if (selectedItem(); as item) {
+    <div class="selected-info">
+      <h2>Selected Item</h2>
+      <p><strong>ID:</strong> {{ item.id }}</p>
+      <p><strong>Title:</strong> {{ item.title }}</p>
+      <p><strong>Description:</strong> {{ item.description }}</p>
+    </div>
+  }
+
+  <div class="back-section">
+    <a
+      routerLink="/about"
+      class="back-link"
+    >
+      ← Back to About
+    </a>
+  </div>
+</div>

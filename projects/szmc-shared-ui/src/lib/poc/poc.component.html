@@ -1,0 +1,18 @@
+<div class="poc-container">
+  <h2>POC Component</h2>
+  <ul class="poc-list">
+    @for (item of items(); track item.id) {
+      <li
+        class="poc-item"
+        (click)="onItemClick(item)"
+        role="button"
+        tabindex="0"
+        (keydown.enter)="onItemClick(item)"
+        (keydown.space)="onItemClick(item)"
+      >
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </li>
+    }
+  </ul>
+</div>

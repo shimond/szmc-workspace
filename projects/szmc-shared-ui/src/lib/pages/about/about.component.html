@@ -1,0 +1,24 @@
+<div class="about-container">
+  <h1>About Our Library 3</h1>
+  <p class="intro">
+    szmc-shared-ui is a modern, accessible Angular component library built with best practices and TypeScript strict mode.
+  </p>
+
+  <div class="stats-grid">
+    @for (stat of stats; track stat.label) {
+      <lib-stats-card [stat]="stat"></lib-stats-card>
+    }
+  </div>
+
+  <div class="description">
+    <h2>Features</h2>
+    <ul>
+      <li>✨ Standalone Components with OnPush Change Detection</li>
+      <li>♿ WCAG AA Compliant Accessibility</li>
+      <li>🎨 Modern, Professional Styling with SCSS</li>
+      <li>🧪 Comprehensive Unit Tests</li>
+      <li>📦 Tree-shakeable and Optimized for Production</li>
+      <li>⚡ Built with Angular 21+ and TypeScript 5.9</li>
+    </ul>
+  </div>
+</div>

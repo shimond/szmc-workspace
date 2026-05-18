@@ -1,0 +1,63 @@
+.poc-demo-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  h1 {
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.intro-text {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.selected-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #f0f6ff;
+  border-left: 4px solid #4a90e2;
+  border-radius: 4px;
+
+  h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.2rem;
+  }
+
+  p {
+    margin: 0.5rem 0;
+    color: #555;
+  }
+
+  strong {
+    color: #333;
+  }
+}
+
+.back-section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.back-link {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: #357abd;
+    text-decoration: underline;
+  }
+
+  &:focus {
+    outline: 2px solid #4a90e2;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
